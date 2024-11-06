@@ -2,6 +2,11 @@ Once the app and database are up and running, one can use the API in the followi
 
 If the database has tables but no records, first create a user.
 
+
+To set up the database with data, do the following steps:
+1. Create a user by using the sign up API call.
+2. Create a realty listing by using the POST Add Home API call.
+
 # Create a User
 
 Create a user by using the Sign Up API Call:
