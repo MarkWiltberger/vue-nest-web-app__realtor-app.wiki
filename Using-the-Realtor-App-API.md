@@ -10,6 +10,6 @@ If the database has tables but no records, to set up the database with data, do 
 7. Retrieve a specific listing by using the Get Home By ID API call.
 8. Edit a listing by using the Update Home API call.
 9. Delete a listing by using the Delete Home API call.
-10. Get a selection of listings by using the Get All Homes API call with filter criteria.
+10. Get a selection of listings by using the Get All Homes API call with filter criteria query parameters.
 
 The API documentation with examples is at the Postman documentation page: [Postman Documentation](https://documenter.getpostman.com/view/25366545/2s9YXiYMRG)
