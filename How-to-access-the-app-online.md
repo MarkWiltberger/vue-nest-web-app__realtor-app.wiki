@@ -12,3 +12,7 @@ You can access the API endpoints at Postman online:
 
 https://www.postman.com/science-meteorologist-84254413/realtor-app-online/collection/gu1pgpa/realtor-app-copy
 
+Documentation for the API can be seen here:
+
+https://www.postman.com/science-meteorologist-84254413/realtor-app-online/documentation/gu1pgpa/realtor-app-copy
+
